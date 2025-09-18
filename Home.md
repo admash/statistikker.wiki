@@ -5,7 +5,7 @@
 
 
 ## Development
-* Worklog
+* [Worklog](https://github.com/admash/statistikker/wiki/Worklog)
 * Design
 
 ### Calendar
