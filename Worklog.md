@@ -5,6 +5,8 @@
 ## 2025-09-18
  * Set up project wiki
  * Start-up meeting with Tom 
+ * Recruitment of testers
+ * 2 hr
 
 # Week 37
 
