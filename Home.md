@@ -6,6 +6,7 @@
 
 ## Development
 * Worklog
+* Design
 
 ### Calendar
 
